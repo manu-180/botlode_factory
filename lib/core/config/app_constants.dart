@@ -127,7 +127,7 @@ abstract class AppConstants {
   // ══════════════════════════════════════════════════════════════════════════
 
   /// Número de WhatsApp de contacto (formato internacional sin +)
-  static const String whatsappNumber = '5491134272488';
+  static const String whatsappNumber = '14244475253';
   
   /// Mensaje predeterminado para WhatsApp
   static const String whatsappDefaultMessage = '¡Hola! Quiero conocer más sobre BotLode Factory';
